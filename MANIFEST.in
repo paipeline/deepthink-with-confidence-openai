@@ -1,0 +1,9 @@
+include README.md
+include LICENSE
+include requirements.txt
+include requirements-dev.txt
+recursive-include src/deepthink_with_confidence_openai *.txt
+recursive-include src/deepthink_with_confidence_openai *.md
+global-exclude *.pyc
+global-exclude *.pyo
+global-exclude __pycache__
